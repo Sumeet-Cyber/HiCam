@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="lensGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="shutterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded App Background -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#bgGrad)" stroke="#334155" stroke-width="6"/>
+
+  <!-- Camera Body -->
+  <g filter="url(#dropShadow)">
+    <!-- Shutter Button Accent -->
+    <rect x="140" y="112" width="56" height="24" rx="8" fill="url(#shutterGrad)"/>
+    <!-- Flash / Sensor dot -->
+    <circle cx="360" cy="190" r="16" fill="#64748b"/>
+
+    <!-- Main Camera Outline & Body -->
+    <path d="M 188 136 L 156 184 L 96 184 C 74 184 56 202 56 224 L 56 384 C 56 406 74 424 96 424 L 416 424 C 438 424 456 406 456 384 L 456 224 C 456 202 438 184 416 184 L 356 184 L 324 136 Z" 
+          fill="#1e293b" stroke="#475569" stroke-width="12" stroke-linejoin="round"/>
+
+    <!-- Lens Outer Ring -->
+    <circle cx="256" cy="304" r="92" fill="#0f172a" stroke="#475569" stroke-width="10"/>
+
+    <!-- Lens Inner Glass -->
+    <circle cx="256" cy="304" r="68" fill="url(#lensGrad)"/>
+
+    <!-- Lens Glare Reflection -->
+    <ellipse cx="236" cy="284" rx="28" ry="16" transform="rotate(-30 236 284)" fill="#ffffff" fill-opacity="0.35"/>
+    <circle cx="276" cy="324" r="8" fill="#ffffff" fill-opacity="0.4"/>
+  </g>
+</svg>

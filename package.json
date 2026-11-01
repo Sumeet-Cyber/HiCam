@@ -3,12 +3,40 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "main": "electron/main.cjs",
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predist": "npm run build",
+    "dist": "electron-builder --linux AppImage",
+    "electron:start": "electron ."
+  },
+  "build": {
+    "appId": "com.hicam.cam",
+    "productName": "HiCam",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "AudioVideo",
+      "icon": "build/icon.png",
+      "synopsis": "Lightweight and modern camera and recorder application",
+      "description": "Capture photos, record video with audio, and record standalone audio directly on Linux."
+    }
   },
   "devDependencies": {
+    "electron": "^34.3.0",
+    "electron-builder": "^26.15.3",
     "vite": "^6.2.0"
   }
 }
