@@ -2,6 +2,7 @@
 
 A lightweight, modern, and privacy-first browser webcam application that captures photos, records videos with audio, and records standalone audio using native Browser APIs (`getUserMedia`, `MediaRecorder`, HTML5 Canvas, and Web Audio API).
 
+## The Story
 Windows has a camera application, but in Linux, its complicated....
 We Linux users know that camera is not something we will need a lot, so we don't think about it. Honestly before being bugged by a random reason a few days ago, I never cared about camera for years on linux. 
 But it turns out having a camera is handy, but having done distro hopping, I knew finding a decent camera application would be a nightmare. I tried a few projects and then decided to make by myself
