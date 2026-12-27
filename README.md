@@ -2,6 +2,14 @@
 
 A lightweight, modern, and privacy-first browser webcam application that captures photos, records videos with audio, and records standalone audio using native Browser APIs (`getUserMedia`, `MediaRecorder`, HTML5 Canvas, and Web Audio API).
 
+Windows has a camera application, but in Linux, its complicated....
+We Linux users know that camera is not something we will need a lot, so we don't think about it. Honestly before being bugged by a random reason a few days ago, I never cared about camera for years on linux. 
+But it turns out having a camera is handy, but having done distro hopping, I knew finding a decent camera application would be a nightmare. I tried a few projects and then decided to make by myself
+
+The reason to use Electron and not the usual 'system level' modules is because I wanted to share it with my friend who uses MintOS, plus I also have 3-4 different OS on which I may need it. Thus I chose to go with standard web browser APIs plus an AppImage release. It took some iterations, but now works flawlessly on my machine.
+
+Check out below for list of features 
+
 ![hiCam Preview](https://github.com/Sumeet-Cyber/HiCam/blob/main/test-results/hiCam_photo_20260910_135217.png) *(Preview)*
 
 ---
