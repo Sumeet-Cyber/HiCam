@@ -2,7 +2,7 @@
 
 A lightweight, modern, and privacy-first browser webcam application that captures photos, records videos with audio, and records standalone audio using native Browser APIs (`getUserMedia`, `MediaRecorder`, HTML5 Canvas, and Web Audio API).
 
-![hiCam Preview](https://raw.githubusercontent.com/placeholder/hicam.png) *(Preview)*
+![hiCam Preview](https://github.com/Sumeet-Cyber/HiCam/blob/main/test-results/hiCam_photo_20260910_135217.png) *(Preview)*
 
 ---
 
