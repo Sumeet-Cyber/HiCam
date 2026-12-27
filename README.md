@@ -10,7 +10,8 @@ The reason to use Electron and not the usual 'system level' modules is because I
 
 Check out below for list of features 
 
-![hiCam Preview](https://github.com/Sumeet-Cyber/HiCam/blob/main/test-results/hiCam_photo_20260910_135217.png) *(Preview)*
+
+![hiCam Preview](https://github.com/Sumeet-Cyber/HiCam/blob/main/test-results/test_pic.png) *(Preview)*
 
 ---
 
